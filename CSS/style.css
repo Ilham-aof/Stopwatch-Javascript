@@ -1,0 +1,43 @@
+.header{
+    margin: 20px;
+    padding: 10px;
+    background-color: chocolate;
+    text-align: center;
+}
+
+h2,p {
+    font-size: 3em ;
+}
+
+#jam,#menit,#detik{
+    font-size: 1em ;
+}
+
+#milidetik{
+    font-size: 0.5em ;
+}
+
+button{
+
+    border: solid 2px black;
+    border-radius: 20px;
+    width: 100px;
+    padding: 10px;
+    font-weight: bold;
+    font-size: 1em;
+
+    &:hover{
+        background-color: white;
+        border: solid 2px chocolate;
+
+    }
+    &:disabled{
+        border: solid 2px grey;
+        color: grey;
+    }
+    &:disabled:hover{
+        border: solid 2px grey;
+        background-color: chocolate;
+        color: grey;
+    }
+}
